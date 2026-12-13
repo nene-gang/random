@@ -1,7 +1,7 @@
-// /api/monitor
+// /api/2026-06-cascinar-mangiando/monitor
 // GET -> { participants: [ { id, nome, checkins:{t1:ts,...}, glasses } ] }
 //
-// Richiede lo stesso binding KV "CHECKINS" usato da /api/checkin
+// Richiede lo stesso binding KV "CHECKINS" usato da /api/2026-06-cascinar-mangiando/checkin
 
 export async function onRequestGet(context) {
   const { env } = context;
