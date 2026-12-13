@@ -113,7 +113,7 @@ async function load(){
   content.textContent = "Caricamento...";
 
   try {
-    const res = await fetch("/api/monitor");
+    const res = await fetch("/api/2026-06-cascinar-mangiando/monitor");
     const data = await res.json();
     const participants = data.participants || [];
 
@@ -135,7 +135,7 @@ async function load(){
       TAPPE.forEach(t => {
         html += `<td class="${p.checkins[t] ? 'ok':'pending'}">${p.checkins[t] ? '✅':'—'}</td>`;
       });
-      const link = window.location.origin + "/tessera.html?id=" + encodeURIComponent(p.id);
+      const link = window.location.origin + "/eventi/2026-06-cascinar-mangiando/tessera.html?id=" + encodeURIComponent(p.id);
       html += `<td class="glasses">${p.glasses}</td><td><a href="${link}" target="_blank">apri</a></td></tr>`;
     });
 

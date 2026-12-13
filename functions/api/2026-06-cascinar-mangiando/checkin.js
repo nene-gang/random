@@ -1,4 +1,4 @@
-// /api/checkin
+// /api/2026-06-cascinar-mangiando/checkin
 // GET  ?id=XXX            -> restituisce { nome, checkins:{t1:ts,...} }
 // POST { id, nome }       -> registra/aggiorna il nome del partecipante
 // POST { id, tappa }      -> segna la tappa come validata (timestamp)
